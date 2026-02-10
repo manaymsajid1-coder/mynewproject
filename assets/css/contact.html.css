@@ -1,0 +1,78 @@
+
+  
+
+.banner  {
+ background: linear-gradient(rgba(108, 94, 94, 0.507),rgba(128, 128, 128, 0.487)), url(gallery/imgs/Make-up\ collection\ -\ Copy.jpg);
+ background-position: center;
+ background-size: cover;   
+ height: 90vh;
+}
+.banner h4{
+    color: rgba(255, 255, 255, 0.841);
+    text-transform: uppercase;
+    font-size: 5em;
+    font-family:Verdana, Geneva, Tahoma, sans-serif;
+    letter-spacing: 2px;
+    padding: 30%;
+    padding-left: 70px;
+}
+.contact{
+    width: 100%;
+    height: 450px;
+    padding-right: 20%;
+    display: flex;
+  
+    flex-direction: column;
+}
+.contact h1{
+    text-transform:uppercase;
+    text-shadow: 0 0  18px rgb(72, 71, 71);
+}
+.contact .cbox{
+    width: 500px;
+      border: 2px solid black;
+      border-top-right-radius: 10%;
+      border-bottom-left-radius: 10%;
+    padding: 20px;
+    background: #5d5c5c81;
+}
+.contact .cbox input{
+    width: 100%;
+    margin-top: 15px;
+    padding: 10px;
+    background-color: rgb(236, 231, 231);
+}
+.contact .cbox input [type="submit"]{
+font-size: 20px;
+background: #000;
+color: #000;
+}
+.a1{
+    width: 300px;
+    height: 100px;
+    border: 2px solid rgb(136, 132, 132);
+    padding: 20px;
+
+    
+}
+.b1{
+    border: 2px solid rgb(127, 125, 125);
+    width: 300px;
+    margin-left: 30px;
+    height: 100px;
+    padding: 20px;
+}
+.c1{
+     border: 2px solid rgb(127, 125, 125);
+    width: 300px;
+    margin-left: 30px;
+    height: 100px;
+    padding: 20px;
+}
+.d1{
+     border: 2px solid rgb(127, 125, 125);
+    width: 300px;
+    margin-left: 30px;
+    height: 100px;
+    padding: 20px;
+}
